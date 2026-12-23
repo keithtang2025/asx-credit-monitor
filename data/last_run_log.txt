@@ -261,158 +261,157 @@ Running ASX credit monitor...
 
 === Watchlist status ===
 status
-GREEN    120
-WATCH     96
+GREEN    121
+WATCH     95
 AMBER     32
 RED        9
 
 === Alerts ===
 ticker                     name status    DD  pd_1y                                                                                                                                                                                     reasons
+MGH.AX     MAAS GROUP FPO [MGH]    RED  1.87  0.030                                                                       DD 1.87 (RED); Z'' 1.75 (AMBER); EBITDA cover 1.5x latest (RED); earnings falling: EBITDA 54% of 3y avg; drawdown 44%
 LLC.AX LEND LEASE STAPLED [LLC]    RED  1.94  0.026                                                                                                                        DD 1.94 (RED); drawdown 66%; one-off items -351m (ratios normalised)
-MGH.AX     MAAS GROUP FPO [MGH]    RED  1.95  0.026                                                                       DD 1.95 (RED); Z'' 1.75 (AMBER); EBITDA cover 1.5x latest (RED); earnings falling: EBITDA 54% of 3y avg; drawdown 44%
-SGR.AX       STAR ENT FPO [SGR]    RED  3.07  0.001                                                                       DD 3.07 (AMBER); Z'' -10.69 (RED); loss-making: cash runway 8 months (RED); one-off items -1,439m (ratios normalised)
-AEL.AX      AMPLITUDE FPO [AEL]    RED  3.19  0.001                                                                                     DD 3.19 (AMBER); Z'' 0.27 (RED); EBITDA cover -0.6x 3y avg (RED); one-off items -0m (ratios normalised)
-NEC.AX       NINE ENT FPO [NEC]    RED  4.21  0.000          Z'' -0.52 (RED); loss-making: cash runway 2 months (RED); CHECK DATA: market (DD 4.2) sees less risk than the accounts; earnings falling: EBITDA turned negative (3y avg positive)
-PDN.AX        PALADIN FPO [PDN]    RED  4.64  0.000                                                                  Z'' 0.24 (RED); EBITDA cover 0.4x 3y avg (RED); CHECK DATA: market (DD 4.6) sees less risk than the accounts; drawdown 50%
-TLX.AX     TELIXPHARM FPO [TLX]    RED  5.08  0.000 Z'' 0.81 (RED); EBITDA cover 0.6x latest (RED); CHECK DATA: market (DD 5.1) sees less risk than the accounts; earnings falling: EBITDA 57% of 3y avg; one-off items 16m (ratios normalised)
+SGR.AX       STAR ENT FPO [SGR]    RED  3.14  0.001                                                                       DD 3.14 (AMBER); Z'' -10.69 (RED); loss-making: cash runway 8 months (RED); one-off items -1,439m (ratios normalised)
+AEL.AX      AMPLITUDE FPO [AEL]    RED  3.22  0.001                                                                                     DD 3.22 (AMBER); Z'' 0.27 (RED); EBITDA cover -0.6x 3y avg (RED); one-off items -0m (ratios normalised)
+NEC.AX       NINE ENT FPO [NEC]    RED  4.24  0.000          Z'' -0.52 (RED); loss-making: cash runway 2 months (RED); CHECK DATA: market (DD 4.2) sees less risk than the accounts; earnings falling: EBITDA turned negative (3y avg positive)
+PDN.AX        PALADIN FPO [PDN]    RED  4.63  0.000                                                                  Z'' 0.24 (RED); EBITDA cover 0.4x 3y avg (RED); CHECK DATA: market (DD 4.6) sees less risk than the accounts; drawdown 51%
+TLX.AX     TELIXPHARM FPO [TLX]    RED  5.03  0.000 Z'' 0.81 (RED); EBITDA cover 0.6x latest (RED); CHECK DATA: market (DD 5.0) sees less risk than the accounts; earnings falling: EBITDA 57% of 3y avg; one-off items 16m (ratios normalised)
 MSB.AX      MESOBLAST FPO [MSB]    RED  5.21  0.000                                                        Z'' -1.05 (RED); loss-making: cash runway 8 months (RED); CHECK DATA: market (DD 5.2) sees less risk than the accounts; drawdown 43%
-IMR.AX  IMRICOR CDI FORUS [IMR]    RED  8.12  0.000                                                      Z'' -11.39 (RED); loss-making: cash runway 10 months (RED); CHECK DATA: market (DD 8.1) sees less risk than the accounts; drawdown 54%
-AXQ.AX AURACONGRP CDI 1:1 [AXQ]  AMBER  2.11  0.017                                                                                                                      DD 2.11 (AMBER); loss-making: cash runway 5 months (RED); drawdown 63%
-ELV.AX     ELEVRA LTH FPO [ELV]  AMBER  2.41  0.008                                                                                                                        DD 2.41 (AMBER); drawdown 76%; one-off items 74m (ratios normalised)
-CIA.AX     CHAMP IRON FPO [CIA]  AMBER  2.50  0.006                                                                                                                                                               DD 2.50 (AMBER); drawdown 74%
+IMR.AX  IMRICOR CDI FORUS [IMR]    RED  8.09  0.000                                                      Z'' -11.39 (RED); loss-making: cash runway 10 months (RED); CHECK DATA: market (DD 8.1) sees less risk than the accounts; drawdown 55%
+AXQ.AX AURACONGRP CDI 1:1 [AXQ]  AMBER  2.14  0.016                                                                                                                      DD 2.14 (AMBER); loss-making: cash runway 5 months (RED); drawdown 62%
+ELV.AX     ELEVRA LTH FPO [ELV]  AMBER  2.42  0.008                                                                                                                        DD 2.42 (AMBER); drawdown 76%; one-off items 74m (ratios normalised)
+CIA.AX     CHAMP IRON FPO [CIA]  AMBER  2.52  0.006                                                                                                                                                               DD 2.52 (AMBER); drawdown 73%
 NXT.AX         NEXTDC FPO [NXT]  AMBER  2.62  0.004                                                                                                                         DD 2.62 (AMBER); Z'' 1.82 (AMBER); EBITDA cover 3.0x latest (AMBER)
-LTR.AX       LIONTOWN FPO [LTR]  AMBER  2.71  0.003                                                                                                                                                               DD 2.71 (AMBER); drawdown 77%
-WEB.AX        WEBBEDS FPO [WEB]  AMBER  2.76  0.003                                                                                                                                                                             DD 2.76 (AMBER)
-IEL.AX            IEL FPO [IEL]  AMBER  2.87  0.002                                                                                                                                             DD 2.87 (AMBER); Z'' 1.70 (AMBER); drawdown 57%
-DGT.AX DIGICO INF STAPLED [DGT]  AMBER  2.90  0.002                                                                                                                                                        DD 2.90 (AMBER); gearing 39% (AMBER)
+WEB.AX        WEBBEDS FPO [WEB]  AMBER  2.71  0.003                                                                                                                                                               DD 2.71 (AMBER); drawdown 41%
+LTR.AX       LIONTOWN FPO [LTR]  AMBER  2.74  0.003                                                                                                                                                               DD 2.74 (AMBER); drawdown 77%
+IEL.AX            IEL FPO [IEL]  AMBER  2.85  0.002                                                                                                                                             DD 2.85 (AMBER); Z'' 1.70 (AMBER); drawdown 58%
+DGT.AX DIGICO INF STAPLED [DGT]  AMBER  2.87  0.002                                                                                                                                                        DD 2.87 (AMBER); gearing 39% (AMBER)
 VEA.AX     VIVA E GRP FPO [VEA]  AMBER  2.94  0.002                                                                                  DD 2.94 (AMBER); Z'' 0.30 (RED); EBITDA cover 2.4x 3y avg (AMBER); one-off items -560m (ratios normalised)
-VGN.AX     VIRGIN AUS FPO [VGN]  AMBER  2.95  0.002                                                                                                                                                                             DD 2.95 (AMBER)
-KAR.AX         KAROON FPO [KAR]  AMBER  3.11  0.001                                                                                                                                                           DD 3.11 (AMBER); Z'' 2.16 (AMBER)
-VSL.AX       VULCAN S FPO [VSL]  AMBER  3.44  0.000                                                                                                                                                                             DD 3.44 (AMBER)
-APE.AX         EAGERS FPO [APE]  AMBER  3.46  0.000                                                                                                                                             DD 3.46 (AMBER); Z'' 1.85 (AMBER); drawdown 47%
-NIC.AX     NICKLINDUS FPO [NIC]  AMBER  3.49  0.000                                                                                                           DD 3.49 (AMBER); Z'' 2.16 (AMBER); EBITDA cover 2.7x 3y avg (AMBER); drawdown 49%
-EQR.AX         EQ RES FPO [EQR]  AMBER  3.56  0.000                                                                                                                              Z'' 1.59 (AMBER); EBITDA cover 0.9x 3y avg (RED); drawdown 44%
+VGN.AX     VIRGIN AUS FPO [VGN]  AMBER  2.96  0.002                                                                                                                                                                             DD 2.96 (AMBER)
+KAR.AX         KAROON FPO [KAR]  AMBER  3.17  0.001                                                                                                                                                           DD 3.17 (AMBER); Z'' 2.16 (AMBER)
+INA.AX    INGENIA STAPLED [INA]  AMBER  3.46  0.000                                                                                                                                     DD 3.46 (AMBER); one-off items -97m (ratios normalised)
+APE.AX         EAGERS FPO [APE]  AMBER  3.47  0.000                                                                                                                                             DD 3.47 (AMBER); Z'' 1.85 (AMBER); drawdown 46%
+NIC.AX     NICKLINDUS FPO [NIC]  AMBER  3.51  0.000                                                                                                                            Z'' 2.16 (AMBER); EBITDA cover 2.7x 3y avg (AMBER); drawdown 49%
+EQR.AX         EQ RES FPO [EQR]  AMBER  3.62  0.000                                                                                                                                            Z'' 1.59 (AMBER); EBITDA cover 0.9x 3y avg (RED)
 CSC.AX   CAPSTONE CDI 1:1 [CSC]  AMBER  3.72  0.000                                                                                                                                                              Z'' 1.91 (AMBER); drawdown 46%
-WTC.AX       WISETECH FPO [WTC]  AMBER  3.97  0.000                                                                                                                                          Z'' 1.88 (AMBER); EBITDA cover 2.6x latest (AMBER)
-GNC.AX      GRAINCORP FPO [GNC]  AMBER  4.34  0.000                                                        EBITDA cover 2.0x 3y avg (RED); CHECK DATA: market (DD 4.3) sees less risk than the accounts; earnings falling: EBITDA 13% of 3y avg
-NUF.AX         NUFARM FPO [NUF]  AMBER  4.39  0.000                                                                              Z'' 1.95 (AMBER); EBITDA cover 0.1x 3y avg (RED); CHECK DATA: market (DD 4.4) sees less risk than the accounts
-NCK.AX     NICK SCALI FPO [NCK]  AMBER  4.60  0.000                                                                                                                                                              Z'' 2.44 (AMBER); drawdown 49%
-AAI.AX ALCOA CORP CDI 1:1 [AAI]  AMBER  4.66  0.000                                                                                                                      Z'' 1.59 (AMBER); drawdown 52%; one-off items 721m (ratios normalised)
-XRO.AX           XERO FPO [XRO]  AMBER  5.15  0.000                                                                                                                                          Z'' 1.74 (AMBER); EBITDA cover 2.2x latest (AMBER)
-SHV.AX         SELECT FPO [SHV]  AMBER  5.19  0.000                                                                                                                                          Z'' 2.59 (AMBER); EBITDA cover 2.5x 3y avg (AMBER)
-CBO.AX         COBRAM FPO [CBO]  AMBER  5.24  0.000                                                           Z'' 1.95 (AMBER); EBITDA cover 3.3x 3y avg (AMBER); earnings falling: EBITDA 32% of 3y avg; one-off items -6m (ratios normalised)
-RIC.AX         RIDLEY FPO [RIC]  AMBER  5.28  0.000                                                                                                    Z'' 0.85 (RED); EBITDA cover 3.9x latest (AMBER); one-off items -37m (ratios normalised)
-PXA.AX      PEXAGROUP FPO [PXA]  AMBER  5.31  0.000                                                                                                                                                              Z'' 2.50 (AMBER); drawdown 55%
-CKF.AX     COLLINS FD FPO [CKF]  AMBER  5.61  0.000                                                                                                                                            Z'' 0.11 (RED); EBITDA cover 2.3x latest (AMBER)
-EDV.AX      ENDEAVOUR FPO [EDV]  AMBER  5.72  0.000                                                                                                                    EBITDA cover 3.9x latest (AMBER); earnings falling: EBITDA 56% of 3y avg
-TWE.AX      TREA WINE FPO [TWE]  AMBER  5.73  0.000                                       Z'' 1.66 (AMBER); EBITDA cover 1.0x latest (RED); CHECK DATA: market (DD 5.7) sees less risk than the accounts; one-off items n/a (ratios normalised)
-MMS.AX       MCMILLAN FPO [MMS]  AMBER  5.86  0.000                                                                                                                                            Z'' 0.99 (RED); EBITDA cover 3.2x latest (AMBER)
-CNU.AX     CHORUS FPO NZX [CNU]  AMBER  8.26  0.000                                                                                                                                            Z'' 0.19 (RED); EBITDA cover 3.3x latest (AMBER)
+WTC.AX       WISETECH FPO [WTC]  AMBER  3.99  0.000                                                                                                                                          Z'' 1.88 (AMBER); EBITDA cover 2.6x latest (AMBER)
+GNC.AX      GRAINCORP FPO [GNC]  AMBER  4.37  0.000                                                        EBITDA cover 2.0x 3y avg (RED); CHECK DATA: market (DD 4.4) sees less risk than the accounts; earnings falling: EBITDA 13% of 3y avg
+NUF.AX         NUFARM FPO [NUF]  AMBER  4.42  0.000                                                                              Z'' 1.95 (AMBER); EBITDA cover 0.1x 3y avg (RED); CHECK DATA: market (DD 4.4) sees less risk than the accounts
+NCK.AX     NICK SCALI FPO [NCK]  AMBER  4.64  0.000                                                                                                                                                              Z'' 2.44 (AMBER); drawdown 49%
+AAI.AX ALCOA CORP CDI 1:1 [AAI]  AMBER  4.64  0.000                                                                                                                      Z'' 1.59 (AMBER); drawdown 52%; one-off items 723m (ratios normalised)
+XRO.AX           XERO FPO [XRO]  AMBER  5.16  0.000                                                                                                                                          Z'' 1.74 (AMBER); EBITDA cover 2.2x latest (AMBER)
+SHV.AX         SELECT FPO [SHV]  AMBER  5.26  0.000                                                                                                                                          Z'' 2.59 (AMBER); EBITDA cover 2.5x 3y avg (AMBER)
+CBO.AX         COBRAM FPO [CBO]  AMBER  5.26  0.000                                                           Z'' 1.95 (AMBER); EBITDA cover 3.3x 3y avg (AMBER); earnings falling: EBITDA 32% of 3y avg; one-off items -6m (ratios normalised)
+RIC.AX         RIDLEY FPO [RIC]  AMBER  5.32  0.000                                                                                                    Z'' 0.85 (RED); EBITDA cover 3.9x latest (AMBER); one-off items -37m (ratios normalised)
+PXA.AX      PEXAGROUP FPO [PXA]  AMBER  5.32  0.000                                                                                                                                                              Z'' 2.50 (AMBER); drawdown 55%
+CKF.AX     COLLINS FD FPO [CKF]  AMBER  5.65  0.000                                                                                                                                            Z'' 0.11 (RED); EBITDA cover 2.3x latest (AMBER)
+TWE.AX      TREA WINE FPO [TWE]  AMBER  5.75  0.000                                       Z'' 1.66 (AMBER); EBITDA cover 1.0x latest (RED); CHECK DATA: market (DD 5.8) sees less risk than the accounts; one-off items n/a (ratios normalised)
+EDV.AX      ENDEAVOUR FPO [EDV]  AMBER  5.79  0.000                                                                                                                    EBITDA cover 3.9x latest (AMBER); earnings falling: EBITDA 56% of 3y avg
+MMS.AX       MCMILLAN FPO [MMS]  AMBER  5.85  0.000                                                                                                                                            Z'' 0.99 (RED); EBITDA cover 3.2x latest (AMBER)
+CNU.AX     CHORUS FPO NZX [CNU]  AMBER  8.30  0.000                                                                                                                                            Z'' 0.19 (RED); EBITDA cover 3.3x latest (AMBER)
 PMT.AX   PMETRES CDI 10:1 [PMT]  AMBER 10.32  0.000                                                                                                                    earnings falling: EBITDA turned negative (3y avg positive); drawdown 70%
 
 === Watch list (single soft signal) ===
 ticker                       name      DD                                                                reasons
-DVP.AX          DEVELOP FPO [DVP]    3.60                                                           drawdown 67%
+DVP.AX          DEVELOP FPO [DVP]    3.61                                                           drawdown 67%
 MIN.AX       MINERALRES FPO [MIN]    3.61                                                           drawdown 40%
-LNW.AX   LIGHT & WO CDI 1:1 [LNW]    3.62                                                       Z'' 2.12 (AMBER)
-ING.AX          INGHAMS FPO [ING]    3.62                                                         Z'' 0.74 (RED)
+ING.AX          INGHAMS FPO [ING]    3.64                                                         Z'' 0.74 (RED)
+LNW.AX   LIGHT & WO CDI 1:1 [LNW]    3.69                                                       Z'' 2.12 (AMBER)
 TAH.AX          TABCORP FPO [TAH]    3.74 Z'' 0.01 (RED); one-offs suspected but not adjustable (signals merged)
-BC8.AX        BLACK CAT FPO [BC8]    3.98                                                           drawdown 67%
-TPW.AX       TEMPLE WEB FPO [TPW]    3.99                                                           drawdown 54%
-KCN.AX        KINGSGATE FPO [KCN]    4.04                                                           drawdown 44%
-ASB.AX       AUSTAL LTD FPO [ASB]    4.19        funding risk (cash covers debt): runway 22 months; drawdown 47%
-LIC.AX        LIFESTYLE FPO [LIC]    4.20                                                           drawdown 40%
+BC8.AX        BLACK CAT FPO [BC8]    3.95                                                           drawdown 67%
+TPW.AX       TEMPLE WEB FPO [TPW]    4.02                                                           drawdown 53%
+KCN.AX        KINGSGATE FPO [KCN]    4.06                                                           drawdown 43%
+LIC.AX        LIFESTYLE FPO [LIC]    4.13                                                           drawdown 42%
+ASB.AX       AUSTAL LTD FPO [ASB]    4.18        funding risk (cash covers debt): runway 22 months; drawdown 47%
+MAH.AX         MACMAHON FPO [MAH]    4.28                                                       Z'' 2.51 (AMBER)
 BGL.AX         BELLEVUE FPO [BGL]    4.28                                                       Z'' 2.50 (AMBER)
-MAH.AX         MACMAHON FPO [MAH]    4.30                                                       Z'' 2.51 (AMBER)
-DMP.AX          DOMINOS FPO [DMP]    4.57                Z'' 0.86 (RED); one-off items -201m (ratios normalised)
-PLS.AX         PLSGROUP FPO [PLS]    4.65                                                           drawdown 59%
-4DX.AX        4DMEDICAL FPO [4DX]    4.92                                                           drawdown 68%
+DMP.AX          DOMINOS FPO [DMP]    4.60                Z'' 0.86 (RED); one-off items -201m (ratios normalised)
+PLS.AX         PLSGROUP FPO [PLS]    4.70                                                           drawdown 58%
+4DX.AX        4DMEDICAL FPO [4DX]    4.95                                                           drawdown 68%
 ELD.AX           ELDERS FPO [ELD]    4.95                                                         Z'' 1.01 (RED)
-VUL.AX         VULCAN E FPO [VUL]    4.96                                                           drawdown 72%
-IDX.AX       INTEG DIAG FPO [IDX]    5.10                                                         Z'' 0.95 (RED)
-ABG.AX       ABACUS STAPLED [ABG]    5.20            gearing 38% (AMBER); one-off items -14m (ratios normalised)
-SEK.AX             SEEK FPO [SEK]    5.24                  drawdown 41%; one-off items -292m (ratios normalised)
+VUL.AX         VULCAN E FPO [VUL]    5.05                                                           drawdown 70%
+IDX.AX       INTEG DIAG FPO [IDX]    5.13                                                         Z'' 0.95 (RED)
 CYL.AX       CAT METALS FPO [CYL]    5.25                                                           drawdown 50%
-GYG.AX        GUZ GOMEZ FPO [GYG]    5.26                                                       Z'' 1.77 (AMBER)
-LOV.AX           LOVISA FPO [LOV]    5.39                                                       Z'' 1.91 (AMBER)
-NXG.AX       NEXGEN CDI 1:1 [NXG]    5.46                  drawdown 41%; one-off items -105m (ratios normalised)
+SEK.AX             SEEK FPO [SEK]    5.26                  drawdown 41%; one-off items -292m (ratios normalised)
+ABG.AX       ABACUS STAPLED [ABG]    5.26            gearing 38% (AMBER); one-off items -14m (ratios normalised)
+GYG.AX        GUZ GOMEZ FPO [GYG]    5.28                                                       Z'' 1.77 (AMBER)
+LOV.AX           LOVISA FPO [LOV]    5.41                                                       Z'' 1.91 (AMBER)
+NXG.AX       NEXGEN CDI 1:1 [NXG]    5.43                  drawdown 42%; one-off items -105m (ratios normalised)
 JHX.AX     J HARDIE CDI 1:1 [JHX]    5.48                                                       Z'' 2.04 (AMBER)
-IPX.AX         IPERIONX FPO [IPX]    5.48         funding risk (cash covers debt): runway 7 months; drawdown 78%
-IPH.AX       IPHLIMITED FPO [IPH]    5.50                                                       Z'' 2.50 (AMBER)
-TUA.AX         TUAS LTD FPO [TUA]    5.51                                                           drawdown 77%
-KLS.AX          KELSIAN FPO [KLS]    5.52                                                       Z'' 1.29 (AMBER)
-WOR.AX           WORLEY FPO [WOR]    5.57                                                       Z'' 1.41 (AMBER)
-SUL.AX       SUPARETAIL FPO [SUL]    5.66                                                       Z'' 1.19 (AMBER)
-SGM.AX       SIMS METAL FPO [SGM]    5.86                                                       Z'' 2.35 (AMBER)
-ALD.AX            AMPOL FPO [ALD]    5.87                                                       Z'' 1.40 (AMBER)
+IPH.AX       IPHLIMITED FPO [IPH]    5.49                                                       Z'' 2.50 (AMBER)
+TUA.AX         TUAS LTD FPO [TUA]    5.49                                                           drawdown 77%
+IPX.AX         IPERIONX FPO [IPX]    5.52         funding risk (cash covers debt): runway 7 months; drawdown 77%
+KLS.AX          KELSIAN FPO [KLS]    5.56                                                       Z'' 1.29 (AMBER)
+WOR.AX           WORLEY FPO [WOR]    5.62                                                       Z'' 1.41 (AMBER)
+SUL.AX       SUPARETAIL FPO [SUL]    5.70                                                       Z'' 1.19 (AMBER)
+ALD.AX            AMPOL FPO [ALD]    5.88                                                       Z'' 1.40 (AMBER)
+SGM.AX       SIMS METAL FPO [SGM]    5.90                                                       Z'' 2.35 (AMBER)
+GLF.AX      GEMLIFE STAPLED [GLF]    5.91                                                           drawdown 47%
+TEA.AX           TASMEA FPO [TEA]    6.02                                                       Z'' 2.26 (AMBER)
 DRO.AX            DRONE FPO [DRO]    6.04                                                           drawdown 67%
-TEA.AX           TASMEA FPO [TEA]    6.05                                                       Z'' 2.26 (AMBER)
-ACL.AX       AUCLINICAL FPO [ACL]    6.08                                                         Z'' 0.89 (RED)
-RHC.AX           RAMSAY FPO [RHC]    6.28                                                         Z'' 0.91 (RED)
-EBO.AX          EBOS FPO NZ [EBO]    6.32                                                       Z'' 1.49 (AMBER)
-GLF.AX      GEMLIFE STAPLED [GLF]    6.39                                                           drawdown 43%
-AMC.AX    AMCOR PLC CDI 1:1 [AMC]    6.44                                                       Z'' 1.26 (AMBER)
-FBU.AX    FLETBUILD FPO NZX [FBU]    6.48                                                       Z'' 1.90 (AMBER)
-HVN.AX           HARVEY FPO [HVN]    6.57                                                           drawdown 45%
+ACL.AX       AUCLINICAL FPO [ACL]    6.10                                                         Z'' 0.89 (RED)
+RHC.AX           RAMSAY FPO [RHC]    6.31                                                         Z'' 0.91 (RED)
+EBO.AX          EBOS FPO NZ [EBO]    6.33                                                       Z'' 1.49 (AMBER)
+AMC.AX    AMCOR PLC CDI 1:1 [AMC]    6.46                                                       Z'' 1.26 (AMBER)
+FBU.AX    FLETBUILD FPO NZX [FBU]    6.49                                                       Z'' 1.90 (AMBER)
 NWH.AX       NRWHOLDLTD FPO [NWH]    6.58                                                       Z'' 1.96 (AMBER)
-COH.AX         COCHLEAR FPO [COH]    6.59                                                           drawdown 41%
-SLC.AX        SUPERLOOP FPO [SLC]    6.62                                                         Z'' 0.39 (RED)
-IFT.AX     INFRATIL FPO NZX [IFT]    6.73                                                         Z'' 1.07 (RED)
-STO.AX           SANTOS FPO [STO]    6.97                                                       Z'' 1.65 (AMBER)
-CWY.AX        CLEANAWAY FPO [CWY]    7.01                                                         Z'' 0.75 (RED)
+COH.AX         COCHLEAR FPO [COH]    6.60                                                           drawdown 41%
+HVN.AX           HARVEY FPO [HVN]    6.61                                                           drawdown 44%
+SLC.AX        SUPERLOOP FPO [SLC]    6.61                                                         Z'' 0.39 (RED)
+IFT.AX     INFRATIL FPO NZX [IFT]    6.76                                                         Z'' 1.07 (RED)
 SDR.AX       SITEMINDER FPO [SDR]    7.01                     drawdown 50%; one-off items 0m (ratios normalised)
-BRE.AX       BRZLINRARE FPO [BRE]    7.03                                                           drawdown 68%
-WDS.AX         WOODSIDE FPO [WDS]    7.07                                                       Z'' 2.23 (AMBER)
-A4N.AX        ALPHA HPA FPO [A4N]    7.09                                                           drawdown 58%
+CWY.AX        CLEANAWAY FPO [CWY]    7.01                                                         Z'' 0.75 (RED)
+STO.AX           SANTOS FPO [STO]    7.03                                                       Z'' 1.65 (AMBER)
+A4N.AX        ALPHA HPA FPO [A4N]    7.06                                                           drawdown 59%
+BRE.AX       BRZLINRARE FPO [BRE]    7.09                                                           drawdown 66%
+WDS.AX         WOODSIDE FPO [WDS]    7.12                                                       Z'' 2.23 (AMBER)
 DNL.AX       DYNO NOBEL FPO [DNL]    7.41                                                       Z'' 2.53 (AMBER)
-SHL.AX       SONIC HLTH FPO [SHL]    7.43                                                       Z'' 2.18 (AMBER)
-EVT.AX           EVTLTD FPO [EVT]    7.49                                                         Z'' 1.09 (RED)
-GWA.AX        GWA GROUP FPO [GWA]    7.50                                                       Z'' 2.41 (AMBER)
-GOZ.AX    GROWTHPRO STAPLED [GOZ]    7.58                                                    gearing 44% (AMBER)
+SHL.AX       SONIC HLTH FPO [SHL]    7.47                                                       Z'' 2.18 (AMBER)
+GWA.AX        GWA GROUP FPO [GWA]    7.51                                                       Z'' 2.41 (AMBER)
+EVT.AX           EVTLTD FPO [EVT]    7.53                                                         Z'' 1.09 (RED)
 PDI.AX          PDIGOLD FPO [PDI]    7.67                      funding risk (cash covers debt): runway 12 months
-DBI.AX    DALRYMPLE STAPLED [DBI]    7.75                                                    gearing 60% (AMBER)
-ALQ.AX              ALS FPO [ALQ]    7.80                                                       Z'' 2.32 (AMBER)
-FMG.AX        FORTESCUE FPO [FMG]    7.82                                                           drawdown 41%
-DYL.AX         D YELLOW FPO [DYL]    7.84                                                           drawdown 74%
-RFF.AX   RURALFUNDS STAPLED [RFF]    7.89                                                    gearing 42% (AMBER)
-ELS.AX          ELSIGHT FPO [ELS]    7.90                                                           drawdown 85%
-AYA.AX           ARTRYA FPO [AYA]    7.93        funding risk (cash covers debt): runway 17 months; drawdown 66%
-LIN.AX          LINDIAN FPO [LIN]    8.12                                                           drawdown 68%
-MI6.AX       MINERAL260 FPO [MI6]    8.19                      funding risk (cash covers debt): runway 18 months
-CHN.AX          CHALICE FPO [CHN]    8.26        funding risk (cash covers debt): runway 19 months; drawdown 61%
-ABB.AX       AUSSIEBAND FPO [ABB]    8.27                                                       Z'' 2.17 (AMBER)
-SLX.AX            SILEX FPO [SLX]    8.32                                                           drawdown 67%
-ORI.AX            ORICA FPO [ORI]    8.43                                                       Z'' 1.52 (AMBER)
-WBT.AX       WEEBITNANO FPO [WBT]    8.45                                                           drawdown 72%
-SCG.AX      SCENTRE STAPLED [SCG]    8.51                                                    gearing 42% (AMBER)
-SRG.AX        SRGGLOBAL FPO [SRG]    8.53                                                       Z'' 1.82 (AMBER)
-SPK.AX     SPARK NZ FPO NZX [SPK]    8.66                                                       Z'' 2.35 (AMBER)
-HDN.AX HOMECO DNR ORD UNITS [HDN]    9.08                                                    gearing 36% (AMBER)
-TPG.AX       TPGLIMITED FPO [TPG]    9.09                                                        Z'' -0.30 (RED)
-ARB.AX         ARB CORP FPO [ARB]    9.17                                                           drawdown 44%
-CUV.AX         CLINUVEL FPO [CUV]    9.35                                                           drawdown 55%
-DOW.AX       DOWNER EDI FPO [DOW]    9.40                                                         Z'' 0.93 (RED)
-ARU.AX          ARAFURA FPO [ARU]   10.08                                                           drawdown 64%
-BGA.AX             BEGA FPO [BGA]   10.09                                                       Z'' 1.51 (AMBER)
-IGO.AX       IGOLIMITED FPO [IGO]   10.33                                                           drawdown 50%
-BNZ.AX   BENZMINING CDI 1:1 [BNZ]   10.37                      funding risk (cash covers debt): runway 24 months
-WA1.AX          WA1 RES FPO [WA1]   11.00                                                           drawdown 63%
-TCL.AX   TRANSURBAN STAPLED [TCL]   12.21                                                    gearing 59% (AMBER)
-WES.AX        WESFARMER FPO [WES]   12.41                                                       Z'' 1.80 (AMBER)
+GOZ.AX    GROWTHPRO STAPLED [GOZ]    7.73                                                    gearing 44% (AMBER)
+DBI.AX    DALRYMPLE STAPLED [DBI]    7.80                                                    gearing 60% (AMBER)
+FMG.AX        FORTESCUE FPO [FMG]    7.80                                                           drawdown 41%
+ALQ.AX              ALS FPO [ALQ]    7.83                                                       Z'' 2.32 (AMBER)
+DYL.AX         D YELLOW FPO [DYL]    7.85                                                           drawdown 74%
+ELS.AX          ELSIGHT FPO [ELS]    7.91                                                           drawdown 84%
+RFF.AX   RURALFUNDS STAPLED [RFF]    7.95                                                    gearing 42% (AMBER)
+AYA.AX           ARTRYA FPO [AYA]    7.97        funding risk (cash covers debt): runway 17 months; drawdown 65%
+MI6.AX       MINERAL260 FPO [MI6]    8.17                      funding risk (cash covers debt): runway 18 months
+LIN.AX          LINDIAN FPO [LIN]    8.18                                                           drawdown 65%
+ABB.AX       AUSSIEBAND FPO [ABB]    8.28                                                       Z'' 2.17 (AMBER)
+CHN.AX          CHALICE FPO [CHN]    8.29        funding risk (cash covers debt): runway 19 months; drawdown 61%
+SLX.AX            SILEX FPO [SLX]    8.31                                                           drawdown 68%
+WBT.AX       WEEBITNANO FPO [WBT]    8.44                                                           drawdown 73%
+ORI.AX            ORICA FPO [ORI]    8.45                                                       Z'' 1.52 (AMBER)
+SCG.AX      SCENTRE STAPLED [SCG]    8.54                                                    gearing 42% (AMBER)
+SRG.AX        SRGGLOBAL FPO [SRG]    8.55                                                       Z'' 1.82 (AMBER)
+SPK.AX     SPARK NZ FPO NZX [SPK]    8.67                                                       Z'' 2.35 (AMBER)
+TPG.AX       TPGLIMITED FPO [TPG]    9.11                                                        Z'' -0.30 (RED)
+HDN.AX HOMECO DNR ORD UNITS [HDN]    9.12                                                    gearing 36% (AMBER)
+ARB.AX         ARB CORP FPO [ARB]    9.21                                                           drawdown 42%
+CUV.AX         CLINUVEL FPO [CUV]    9.40                                                           drawdown 53%
+DOW.AX       DOWNER EDI FPO [DOW]    9.43                                                         Z'' 0.93 (RED)
+ARU.AX          ARAFURA FPO [ARU]   10.10                                                           drawdown 64%
+BGA.AX             BEGA FPO [BGA]   10.14                                                       Z'' 1.51 (AMBER)
+BNZ.AX   BENZMINING CDI 1:1 [BNZ]   10.34                      funding risk (cash covers debt): runway 24 months
+IGO.AX       IGOLIMITED FPO [IGO]   10.37                                                           drawdown 48%
+WA1.AX          WA1 RES FPO [WA1]   11.01                                                           drawdown 63%
+TCL.AX   TRANSURBAN STAPLED [TCL]   12.31                                                    gearing 59% (AMBER)
+WES.AX        WESFARMER FPO [WES]   12.45                                                       Z'' 1.80 (AMBER)
 SSM.AX        SRVSTREAM FPO [SSM]   12.79                                                       Z'' 2.20 (AMBER)
-TLC.AX          LOTTERY FPO [TLC]   12.87                                                        Z'' -0.48 (RED)
-TLS.AX          TELSTRA FPO [TLS]   13.82                                                         Z'' 1.07 (RED)
-A2M.AX       A2 MILK FPO NZ [A2M]   13.82                                                           drawdown 40%
-PYC.AX       PYC THERAP FPO [PYC]   14.70         funding risk (cash covers debt): runway 8 months; drawdown 47%
-TCG.AX       TURACOGOLD FPO [TCG]   14.73                      funding risk (cash covers debt): runway 23 months
+TLC.AX          LOTTERY FPO [TLC]   12.90                                                        Z'' -0.48 (RED)
+TLS.AX          TELSTRA FPO [TLS]   13.86                                                         Z'' 1.07 (RED)
+TCG.AX       TURACOGOLD FPO [TCG]   14.62                      funding risk (cash covers debt): runway 23 months
+PYC.AX       PYC THERAP FPO [PYC]   14.76         funding risk (cash covers debt): runway 8 months; drawdown 47%
 OML.AX         OOHMEDIA FPO [OML]   15.00                                                         Z'' 0.68 (RED)
 CU6.AX       CLARITY PH FPO [CU6] no debt         funding risk (cash covers debt): runway 6 months; drawdown 46%
-EIQ.AX        ECHOIQLTD FPO [EIQ] no debt         funding risk (cash covers debt): runway 5 months; drawdown 75%
+EIQ.AX        ECHOIQLTD FPO [EIQ] no debt         funding risk (cash covers debt): runway 5 months; drawdown 76%
 
 === Data quality checks (verify against annual reports) ===
 ticker                                                                                                                                                    data_issues
-LLC.AX                                                                            Yahoo EBIT -395m includes -251m of non-operating items; used operating income -144m
 MGH.AX                                                                                Yahoo EBIT 155m includes 108m of non-operating items; used operating income 47m
+LLC.AX                                                                            Yahoo EBIT -395m includes -251m of non-operating items; used operating income -144m
 SGR.AX                                                                             Yahoo EBIT -195m includes 157m of non-operating items; used operating income -352m
 AEL.AX                                                                                Yahoo EBIT -16m includes 10m of non-operating items; used operating income -25m
 NEC.AX                                                                              Yahoo EBIT -459m includes 78m of non-operating items; used operating income -537m
@@ -424,35 +423,35 @@ AXQ.AX                                                                          
 ELV.AX                                                               converted from USD; Yahoo EBIT 80m includes 78m of non-operating items; used operating income 1m
 CIA.AX                                                                                                                                             converted from CAD
 NXT.AX                                                                               Yahoo EBIT 104m includes 141m of non-operating items; used operating income -36m
-LTR.AX                                                                                 Yahoo EBIT 20m includes -30m of non-operating items; used operating income 50m
 WEB.AX                                                                                 Yahoo EBIT 84m includes -13m of non-operating items; used operating income 97m
+LTR.AX                                                                                 Yahoo EBIT 20m includes -30m of non-operating items; used operating income 50m
 DGT.AX                                                                                                                                                 missing ebitda
 VEA.AX                                                                             Yahoo EBIT -443m includes -689m of non-operating items; used operating income 245m
 VGN.AX                                                                               Yahoo EBIT 837m includes 131m of non-operating items; used operating income 706m
-KAR.AX                                                            converted from USD; Yahoo EBIT 339m includes 79m of non-operating items; used operating income 260m
-VSL.AX                                                             converted from NZD; Yahoo EBIT 39m includes 68m of non-operating items; used operating income -29m
+KAR.AX                                                            converted from USD; Yahoo EBIT 340m includes 79m of non-operating items; used operating income 261m
+INA.AX                                                                                Yahoo EBIT 237m includes 87m of non-operating items; used operating income 150m
 NIC.AX                                                            converted from USD; Yahoo EBIT 206m includes 27m of non-operating items; used operating income 179m
-CSC.AX                                                           converted from USD; Yahoo EBIT 921m includes 180m of non-operating items; used operating income 741m
-WTC.AX                                                            converted from USD; Yahoo EBIT 551m includes 70m of non-operating items; used operating income 481m
+CSC.AX                                                           converted from USD; Yahoo EBIT 923m includes 180m of non-operating items; used operating income 743m
+WTC.AX                                                            converted from USD; Yahoo EBIT 553m includes 70m of non-operating items; used operating income 483m
 GNC.AX                                                                                Yahoo EBIT 64m includes 161m of non-operating items; used operating income -97m
 NUF.AX                                                                               Yahoo EBIT 50m includes 206m of non-operating items; used operating income -157m
-AAI.AX                                                       converted from USD; Yahoo EBIT 1,878m includes 713m of non-operating items; used operating income 1,165m
-XRO.AX                                                           converted from NZD; Yahoo EBIT 349m includes 362m of non-operating items; used operating income -13m
+AAI.AX                                                       converted from USD; Yahoo EBIT 1,883m includes 715m of non-operating items; used operating income 1,168m
+XRO.AX                                                           converted from NZD; Yahoo EBIT 349m includes 361m of non-operating items; used operating income -13m
 SHV.AX                                                                  missing ebitda; Yahoo EBIT 54m includes 11m of non-operating items; used operating income 43m
 RIC.AX                                                                               Yahoo EBIT 68m includes 229m of non-operating items; used operating income -161m
 PXA.AX                                                                                   Yahoo EBIT 60m includes 9m of non-operating items; used operating income 51m
 CKF.AX                                                                                Yahoo EBIT 115m includes 123m of non-operating items; used operating income -8m
-EDV.AX                                                                              Yahoo EBIT 283m includes 495m of non-operating items; used operating income -212m
 TWE.AX                                                                          Yahoo EBIT -1,172m includes -1,229m of non-operating items; used operating income 58m
+EDV.AX                                                                              Yahoo EBIT 283m includes 495m of non-operating items; used operating income -212m
 MMS.AX                                                                                Yahoo EBIT 198m includes 129m of non-operating items; used operating income 68m
 CNU.AX                                                                                                                                             converted from NZD
 PMT.AX                                                             converted from CAD; Yahoo EBIT -8m includes 16m of non-operating items; used operating income -24m
 MIN.AX                                                                           Yahoo EBIT 2,107m includes 252m of non-operating items; used operating income 1,855m
-LNW.AX                                                      converted from USD; Yahoo EBIT 1,043m includes -343m of non-operating items; used operating income 1,386m
 ING.AX                                                                                Yahoo EBIT 110m includes 119m of non-operating items; used operating income -8m
+LNW.AX                                                      converted from USD; Yahoo EBIT 1,046m includes -344m of non-operating items; used operating income 1,390m
 TPW.AX                                                                                                                                       missing interest_expense
-ASB.AX                                                                             Yahoo EBIT -112m includes 105m of non-operating items; used operating income -218m
 LIC.AX                                                                                  Yahoo EBIT 77m includes 82m of non-operating items; used operating income -5m
+ASB.AX                                                                             Yahoo EBIT -112m includes 105m of non-operating items; used operating income -218m
 BGL.AX                                                                                 Yahoo EBIT 18m includes -15m of non-operating items; used operating income 34m
 DMP.AX                                                                             Yahoo EBIT -120m includes -347m of non-operating items; used operating income 227m
 PLS.AX                                                                               Yahoo EBIT 879m includes 433m of non-operating items; used operating income 446m
@@ -460,67 +459,66 @@ PLS.AX                                                                          
 ELD.AX                                                                                 Yahoo EBIT 134m includes 68m of non-operating items; used operating income 66m
 VUL.AX                                                          converted from EUR; Yahoo EBIT -109m includes 42m of non-operating items; used operating income -151m
 IDX.AX                                                                                 Yahoo EBIT 52m includes -16m of non-operating items; used operating income 68m
-ABG.AX                                                                                Yahoo EBIT -31m includes -92m of non-operating items; used operating income 61m
 SEK.AX                                                                             Yahoo EBIT -252m includes -558m of non-operating items; used operating income 306m
-NXG.AX                                                         converted from CAD; Yahoo EBIT -267m includes -170m of non-operating items; used operating income -96m
-JHX.AX                                                        converted from USD; Yahoo EBIT 673m includes -437m of non-operating items; used operating income 1,110m
-IPX.AX                                                                                                                                             converted from USD
+ABG.AX                                                                                Yahoo EBIT -31m includes -92m of non-operating items; used operating income 61m
+NXG.AX                                                         converted from CAD; Yahoo EBIT -266m includes -170m of non-operating items; used operating income -96m
+JHX.AX                                                        converted from USD; Yahoo EBIT 675m includes -439m of non-operating items; used operating income 1,114m
 TUA.AX                                                              converted from SGD; Yahoo EBIT 40m includes 13m of non-operating items; used operating income 26m
+IPX.AX                                                                                                                                             converted from USD
 WOR.AX                                                                               Yahoo EBIT 541m includes 142m of non-operating items; used operating income 399m
 SUL.AX                                                                               Yahoo EBIT 286m includes 313m of non-operating items; used operating income -28m
-SGM.AX                                                                               Yahoo EBIT 419m includes 120m of non-operating items; used operating income 299m
 ALD.AX                                                                              Yahoo EBIT 393m includes -123m of non-operating items; used operating income 516m
-DRO.AX                                                                                  Yahoo EBIT 2m includes 17m of non-operating items; used operating income -15m
-TEA.AX                                                                                 Yahoo EBIT 113m includes 13m of non-operating items; used operating income 99m
-ACL.AX                                                                                 Yahoo EBIT 41m includes -20m of non-operating items; used operating income 61m
+SGM.AX                                                                               Yahoo EBIT 419m includes 120m of non-operating items; used operating income 299m
 GLF.AX                                                                                 Yahoo EBIT 74m includes -13m of non-operating items; used operating income 87m
-AMC.AX                                                      converted from USD; Yahoo EBIT 3,009m includes -367m of non-operating items; used operating income 3,376m
+TEA.AX                                                                                 Yahoo EBIT 113m includes 13m of non-operating items; used operating income 99m
+DRO.AX                                                                                  Yahoo EBIT 2m includes 17m of non-operating items; used operating income -15m
+ACL.AX                                                                                 Yahoo EBIT 41m includes -20m of non-operating items; used operating income 61m
+AMC.AX                                                      converted from USD; Yahoo EBIT 3,018m includes -368m of non-operating items; used operating income 3,386m
 FBU.AX                                                            converted from NZD; Yahoo EBIT 246m includes 192m of non-operating items; used operating income 54m
 HVN.AX                                                                               Yahoo EBIT 847m includes 422m of non-operating items; used operating income 425m
-IFT.AX                                                           converted from NZD; Yahoo EBIT 509m includes 341m of non-operating items; used operating income 168m
-STO.AX                                                       converted from USD; Yahoo EBIT 2,319m includes 506m of non-operating items; used operating income 1,813m
+IFT.AX                                                           converted from NZD; Yahoo EBIT 508m includes 340m of non-operating items; used operating income 168m
 CWY.AX                                                                                Yahoo EBIT 283m includes 40m of non-operating items; used operating income 242m
-WDS.AX                                                                                                                                             converted from USD
+STO.AX                                                       converted from USD; Yahoo EBIT 2,326m includes 507m of non-operating items; used operating income 1,819m
 A4N.AX                                                                                 Yahoo EBIT -43m includes 6m of non-operating items; used operating income -49m
+WDS.AX                                                                                                                                             converted from USD
 DNL.AX                                                                                Yahoo EBIT 377m includes 73m of non-operating items; used operating income 304m
-EVT.AX                                                                                 Yahoo EBIT 129m includes 36m of non-operating items; used operating income 93m
 GWA.AX                                                                                  Yahoo EBIT 76m includes 14m of non-operating items; used operating income 62m
+EVT.AX                                                                                 Yahoo EBIT 129m includes 36m of non-operating items; used operating income 93m
+PDI.AX                                                          converted from USD; Yahoo EBIT -66m includes 366m of non-operating items; used operating income -432m
 GOZ.AX                                                                               Yahoo EBIT 187m includes -32m of non-operating items; used operating income 219m
-PDI.AX                                                          converted from USD; Yahoo EBIT -66m includes 365m of non-operating items; used operating income -431m
 DBI.AX                                                                                Yahoo EBIT 255m includes 190m of non-operating items; used operating income 65m
-FMG.AX                                                    converted from USD; Yahoo EBIT 6,772m includes -1,117m of non-operating items; used operating income 7,889m
+FMG.AX                                                    converted from USD; Yahoo EBIT 6,792m includes -1,120m of non-operating items; used operating income 7,913m
 DYL.AX                                                                                                                                       missing interest_expense
-RFF.AX                                                                                 Yahoo EBIT 146m includes 94m of non-operating items; used operating income 52m
 ELS.AX                                                                                                                                             converted from USD
+RFF.AX                                                                                 Yahoo EBIT 146m includes 94m of non-operating items; used operating income 52m
 LIN.AX                                                                               Yahoo EBIT -32m includes -14m of non-operating items; used operating income -18m
 ABB.AX                                                                                 Yahoo EBIT 72m includes -17m of non-operating items; used operating income 89m
 SLX.AX                                                                                Yahoo EBIT -39m includes -34m of non-operating items; used operating income -5m
 SCG.AX                                                                           Yahoo EBIT 2,451m includes 648m of non-operating items; used operating income 1,803m
-SPK.AX                                                           converted from NZD; Yahoo EBIT 550m includes 205m of non-operating items; used operating income 345m
-HDN.AX                                                                               Yahoo EBIT 452m includes 196m of non-operating items; used operating income 256m
+SPK.AX                                                           converted from NZD; Yahoo EBIT 549m includes 204m of non-operating items; used operating income 345m
 TPG.AX                                                                               Yahoo EBIT 50m includes -349m of non-operating items; used operating income 399m
+HDN.AX                                                                               Yahoo EBIT 452m includes 196m of non-operating items; used operating income 256m
 ARU.AX                                                                                Yahoo EBIT -41m includes 16m of non-operating items; used operating income -58m
 BGA.AX                                                                                  Yahoo EBIT 98m includes 84m of non-operating items; used operating income 14m
-IGO.AX                                                                              Yahoo EBIT 149m includes 273m of non-operating items; used operating income -125m
 BNZ.AX                                                                                                                                             converted from CAD
+IGO.AX                                                                              Yahoo EBIT 149m includes 273m of non-operating items; used operating income -125m
 TCL.AX                                                                           Yahoo EBIT 1,347m includes 177m of non-operating items; used operating income 1,170m
 SSM.AX                                                                                  Yahoo EBIT 80m includes 14m of non-operating items; used operating income 66m
 TLS.AX                                                                           Yahoo EBIT 3,918m includes 531m of non-operating items; used operating income 3,387m
-A2M.AX                                                            converted from NZD; Yahoo EBIT 246m includes 42m of non-operating items; used operating income 204m
-PYC.AX                                                                                Yahoo EBIT -44m includes 39m of non-operating items; used operating income -83m
 TCG.AX                                                                                 Yahoo EBIT -27m includes 8m of non-operating items; used operating income -35m
+PYC.AX                                                                                Yahoo EBIT -44m includes 39m of non-operating items; used operating income -83m
 OML.AX                                                                                Yahoo EBIT 46m includes -76m of non-operating items; used operating income 122m
 CU6.AX                                                                                                       missing interest_expense; no debt split, used total debt
 EIQ.AX                                                                                                       missing interest_expense; no debt split, used total debt
-INA.AX                                                                                Yahoo EBIT 237m includes 87m of non-operating items; used operating income 150m
+VSL.AX                                                             converted from NZD; Yahoo EBIT 39m includes 68m of non-operating items; used operating income -29m
 ILU.AX                                                                             Yahoo EBIT -408m includes -560m of non-operating items; used operating income 152m
 360.AX                                                                                                                   missing interest_expense; converted from USD
-RSG.AX                                                           converted from USD; Yahoo EBIT 380m includes -94m of non-operating items; used operating income 474m
+RSG.AX                                                           converted from USD; Yahoo EBIT 381m includes -94m of non-operating items; used operating income 475m
 CXO.AX                                                                                Yahoo EBIT -25m includes 20m of non-operating items; used operating income -44m
-SMR.AX                                                          converted from USD; Yahoo EBIT -38m includes -341m of non-operating items; used operating income 303m
+SMR.AX                                                          converted from USD; Yahoo EBIT -38m includes -342m of non-operating items; used operating income 304m
 PRN.AX                                                                               Yahoo EBIT 241m includes -50m of non-operating items; used operating income 292m
-MP1.AX                                                                               Yahoo EBIT -51m includes -19m of non-operating items; used operating income -32m
 ORA.AX                                                                              Yahoo EBIT -538m includes -602m of non-operating items; used operating income 63m
+MP1.AX                                                                               Yahoo EBIT -51m includes -19m of non-operating items; used operating income -32m
 FLT.AX                                                                                Yahoo EBIT 277m includes 75m of non-operating items; used operating income 201m
 WHC.AX                                                                            Yahoo EBIT 780m includes -355m of non-operating items; used operating income 1,135m
 QAN.AX                                                                           Yahoo EBIT 2,126m includes 326m of non-operating items; used operating income 1,800m
@@ -529,14 +527,14 @@ CMW.AX                                                                          
 UNI.AX                                                                                 Yahoo EBIT 35m includes -28m of non-operating items; used operating income 64m
 BPT.AX                                                                                Yahoo EBIT 462m includes 60m of non-operating items; used operating income 402m
 IMD.AX                                                                                 Yahoo EBIT 113m includes 47m of non-operating items; used operating income 66m
-S32.AX                                                     converted from USD; Yahoo EBIT 2,425m includes 1,062m of non-operating items; used operating income 1,363m
+S32.AX                                                     converted from USD; Yahoo EBIT 2,432m includes 1,065m of non-operating items; used operating income 1,367m
 SGP.AX                                                                             Yahoo EBIT 1,145m includes 418m of non-operating items; used operating income 727m
 REH.AX                                                                               Yahoo EBIT 483m includes 322m of non-operating items; used operating income 161m
 SKG.AX                                                                                Yahoo EBIT 192m includes 77m of non-operating items; used operating income 115m
-WGX.AX                                                                              Yahoo EBIT 670m includes -199m of non-operating items; used operating income 868m
 APZ.AX                                                                                 Yahoo EBIT 103m includes 55m of non-operating items; used operating income 48m
-CSL.AX                                                  converted from USD; Yahoo EBIT -5,693m includes -10,458m of non-operating items; used operating income 4,765m
-RWC.AX                                                            converted from USD; Yahoo EBIT 86m includes -41m of non-operating items; used operating income 126m
+WGX.AX                                                                              Yahoo EBIT 670m includes -199m of non-operating items; used operating income 868m
+CSL.AX                                                  converted from USD; Yahoo EBIT -5,710m includes -10,489m of non-operating items; used operating income 4,779m
+RWC.AX                                                            converted from USD; Yahoo EBIT 86m includes -41m of non-operating items; used operating income 127m
 PMV.AX                                                                                Yahoo EBIT 190m includes 32m of non-operating items; used operating income 158m
 CQE.AX                                                                                 Yahoo EBIT 135m includes 58m of non-operating items; used operating income 77m
 NEM.AX                                                                                                                                             converted from USD
@@ -549,54 +547,54 @@ SBM.AX                                                                          
 GPT.AX                                                                             Yahoo EBIT 1,235m includes 591m of non-operating items; used operating income 644m
 WOW.AX                                                                          Yahoo EBIT 1,853m includes 1,981m of non-operating items; used operating income -128m
 BHP.AX                                                                                                                                             converted from USD
-BXB.AX                                                       converted from USD; Yahoo EBIT 2,216m includes 377m of non-operating items; used operating income 1,838m
-BSL.AX                                                                             Yahoo EBIT 1,186m includes 240m of non-operating items; used operating income 946m
+BXB.AX                                                       converted from USD; Yahoo EBIT 2,222m includes 378m of non-operating items; used operating income 1,844m
 VCX.AX                                                                             Yahoo EBIT 1,588m includes 816m of non-operating items; used operating income 771m
-JBH.AX                                                                               Yahoo EBIT 703m includes 247m of non-operating items; used operating income 456m
+BSL.AX                                                                             Yahoo EBIT 1,186m includes 240m of non-operating items; used operating income 946m
 RIO.AX                                                                  converted from USD; share count adjusted from 372m to 1,626m to match market cap (CDI ratio?)
+JBH.AX                                                                               Yahoo EBIT 703m includes 247m of non-operating items; used operating income 456m
 RMS.AX                                                                               Yahoo EBIT 240m includes 132m of non-operating items; used operating income 108m
 CQR.AX                                                                                Yahoo EBIT 467m includes 369m of non-operating items; used operating income 98m
 NWS.AX                                                                    converted from USD; share count adjusted from 178m to 536m to match market cap (CDI ratio?)
 ALX.AX                                                                               Yahoo EBIT 287m includes 311m of non-operating items; used operating income -23m
 SGH.AX share count adjusted from 405m to 811m to match market cap (CDI ratio?); Yahoo EBIT 1,179m includes -146m of non-operating items; used operating income 1,326m
-CIP.AX                                                                                Yahoo EBIT 226m includes 68m of non-operating items; used operating income 158m
 MLX.AX                                                                                Yahoo EBIT 139m includes 17m of non-operating items; used operating income 122m
+CIP.AX                                                                                Yahoo EBIT 226m includes 68m of non-operating items; used operating income 158m
 BOE.AX                                                                                  Yahoo EBIT 6m includes -15m of non-operating items; used operating income 21m
 NAN.AX                                                                                   Yahoo EBIT 22m includes 15m of non-operating items; used operating income 7m
 ORG.AX                                                                           Yahoo EBIT 1,824m includes 499m of non-operating items; used operating income 1,325m
 GMG.AX                                                                           Yahoo EBIT 2,990m includes 2,120m of non-operating items; used operating income 870m
-ANN.AX                                                           converted from USD; Yahoo EBIT 491m includes 121m of non-operating items; used operating income 370m
+ANN.AX                                                           converted from USD; Yahoo EBIT 492m includes 121m of non-operating items; used operating income 371m
 CLW.AX                                                                               Yahoo EBIT 358m includes 239m of non-operating items; used operating income 120m
 YAL.AX                                                                            Yahoo EBIT 658m includes -377m of non-operating items; used operating income 1,035m
-CDA.AX                                                                                Yahoo EBIT 240m includes 43m of non-operating items; used operating income 197m
 MND.AX                                                                                Yahoo EBIT 182m includes 80m of non-operating items; used operating income 102m
-WPR.AX                                                                                Yahoo EBIT 249m includes 97m of non-operating items; used operating income 152m
+CDA.AX                                                                                Yahoo EBIT 240m includes 43m of non-operating items; used operating income 197m
 SFR.AX                                                                                                                                             converted from USD
 RDX.AX                                                                                Yahoo EBIT 132m includes 23m of non-operating items; used operating income 110m
+WPR.AX                                                                                Yahoo EBIT 249m includes 97m of non-operating items; used operating income 152m
 CHC.AX                                                                               Yahoo EBIT 515m includes 348m of non-operating items; used operating income 167m
-RGN.AX                                                                               Yahoo EBIT 340m includes 119m of non-operating items; used operating income 221m
 DPM.AX                                                                                                                                             converted from USD
+RGN.AX                                                                               Yahoo EBIT 340m includes 119m of non-operating items; used operating income 221m
 DXI.AX                                                                                  Yahoo EBIT 91m includes 41m of non-operating items; used operating income 50m
 SMI.AX                                                                                   Yahoo EBIT -1m includes 5m of non-operating items; used operating income -7m
 DTL.AX                                                                                   Yahoo EBIT 79m includes 9m of non-operating items; used operating income 70m
 REG.AX                                                                                Yahoo EBIT 247m includes 189m of non-operating items; used operating income 58m
 SX2.AX                                                                                                                                             converted from CAD
+A2M.AX                                                            converted from NZD; Yahoo EBIT 245m includes 42m of non-operating items; used operating income 204m
 ALL.AX                                                           missing ebitda; Yahoo EBIT 1,982m includes 600m of non-operating items; used operating income 1,382m
 RMD.AX                                                                                                                                             converted from USD
 SIG.AX                                                                             Yahoo EBIT 1,051m includes 144m of non-operating items; used operating income 907m
 BWP.AX                                                                               Yahoo EBIT 452m includes 270m of non-operating items; used operating income 181m
-AIA.AX                                                            converted from NZD; Yahoo EBIT 433m includes 87m of non-operating items; used operating income 347m
+AIA.AX                                                            converted from NZD; Yahoo EBIT 433m includes 86m of non-operating items; used operating income 346m
 PME.AX                                                                                                                                       missing interest_expense
 PRU.AX                                                                                                                                             converted from USD
-FPH.AX                                                           converted from NZD; Yahoo EBIT 531m includes 136m of non-operating items; used operating income 396m
+FPH.AX                                                           converted from NZD; Yahoo EBIT 531m includes 136m of non-operating items; used operating income 395m
 NEU.AX                                                                                                       missing interest_expense; no debt split, used total debt
 
 === Changes since last run ===
 ticker                  name status_prev status  distance_to_default_prev  distance_to_default  dd_change
-VSL.AX    VULCAN S FPO [VSL]       GREEN  AMBER                      3.50                 3.44      -0.06
-NXG.AX  NEXGEN CDI 1:1 [NXG]       GREEN  WATCH                      5.53                 5.46      -0.08
-GLF.AX GEMLIFE STAPLED [GLF]       GREEN  WATCH                      7.69                 6.39      -1.30
-INA.AX INGENIA STAPLED [INA]       AMBER  GREEN                      3.48                 3.52       0.04
+INA.AX INGENIA STAPLED [INA]       GREEN  AMBER                      3.52                 3.46      -0.06
+VSL.AX    VULCAN S FPO [VSL]       AMBER  GREEN                      3.44                 3.53       0.09
+A2M.AX  A2 MILK FPO NZ [A2M]       WATCH  GREEN                     13.82                13.85       0.03
 
 Excluded at run time as financials: CPU.AX, SOL.AX
 
